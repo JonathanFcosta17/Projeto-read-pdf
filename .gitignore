@@ -1,4 +1,13 @@
-venv/
-backup/
-.streamlit/secrets.toml
+# Segredos
 .env
+.streamlit/secrets.toml
+
+# Ambiente
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Saídas locais
+backup/
+*.xlsx
